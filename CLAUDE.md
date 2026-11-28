@@ -177,6 +177,22 @@ is known. Gaps and thin sources go into the batch report as before. When a relea
 also search for interviews with the band/artist — they often carry the background a short
 review needs.
 
+## Sketchy check (from 2026-11-27 on)
+
+While verifying each release, also check for **sketchy** connections: any indication or
+tolerance of nationalism, racism, antisemitism, traditionalism, conservatism, misogyny or
+right-wing ideology — in lyrics and track titles, band statements, labels, distributors, and
+members (including their other bands). Look hardest at **black metal, streetpunk/Oi,
+country/folk, neofolk and folk metal**, but no genre is exempt.
+
+- Report hits in every chunk report under a **Sketchy** heading: what was found, where, and
+  how strong it is (concrete statement/association vs. "unclear, worth a look").
+- Also name what was checked and came up clean, briefly, so Carsten sees the check happened.
+- Don't remove or rewrite an entry over it — the call is Carsten's. Keep it out of the
+  review prose.
+- Non-ideological baggage that surfaces along the way (e.g. criminal convictions) may be
+  mentioned in the report, clearly marked as not ideology.
+
 ## Working alongside Carsten
 
 He keeps the current `releases.md` open and trims entries live while a session runs — a

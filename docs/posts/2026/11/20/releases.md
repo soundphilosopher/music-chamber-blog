@@ -1045,6 +1045,12 @@ Die höchste Primzahl auf dem Mars wohnt in Frankfurt am Main: *Highest Primzahl
 
 ::genre::space rock, krautrock, psych rock
 
+### In Peccatum - In Perpetuum Nobis
+
+Eine der dienstältesten Metalbands der Azoren, seit 1998 aktiv, legt ihr erstes Album vor: *In Peccatum* aus Ponta Delgada haben auf *In Perpetuum Nobis* nicht nur Gitarren, sondern auch azoreanische Gitarre, Mandoline und klassische Gitarre dabei, alle drei von *Neves* gespielt, dazu kommt dort auch der Leadgesang her. *Almeida* spielt Gitarre und singt, *Gouveia* Bass, *Kobyakin* Keyboards, *Oliveira* Schlagzeug; als Gast singt *Amina Sneeuw* auf *Ad Cor* und *She Walks In Beauty*, und die portugiesischen Verse auf *The Damned* stammen von *Daniel de Sá*. Produziert haben *Stepan Kobyakin* und die Band, gemischt und gemastert hat *Kobyakin* im Stepkeys Studio. Neun Stücke in 46 Minuten: *Ad Cor*, *Despondency*, *The Damned*, *This Entity*, *Wall To Abyss*, *Onde A Dor Mora*, *She Walks In Beauty*, *Elegy of Loneliness (A Gothic Requiem)* und *Through Seas of Longing*. **Gothic Metal** mit **Doom-Metal**-Schwere. Atlantische Schwermut, gut gereift.
+
+::genre::gothic metal, doom metal
+
 ### Independent Trucking - Tricera *
 
 *Terry Valhalla*, *Problem Wasp* und *The Hills Have Allies*: Schon die Titel verraten, dass *Independent Trucking* aus Leicester sich nicht allzu ernst nehmen, die Musik dagegen schon. Das Trio spielt Post-Metal, Post-Rock und Post-Punk mit Stoner- und Doom-Einflüssen, komplett instrumental, und *Tricera* ist das Debütalbum, aufgenommen in mehreren Sessions zwischen Mitte 2025 und Frühjahr 2026 im On The Outside Studio von *Dave Carlill*. Sieben Stücke in gut 48 Minuten: *Terry Valhalla*, *Formyle Of Ceres*, das fast zehnminütige *Galleon*, *Centaur Army*, *Problem Wasp*, *This Is Your Life* und *The Hills Have Allies*. **Post Metal** und **Post-Rock** mit Doom-Gewicht, ganz **instrumental**. Unabhängiger Schwerlastverkehr.
@@ -1074,6 +1080,12 @@ Ein Kapitel mehr, und zwar ein langes: *Madryghal* aus Lecco, eine Power- und Cl
 Ein Eröffnungsstück von 21 Minuten, das sagt alles: *Tempus Fractum* ist das zweite Album von *Moon Cluster* aus Bilbao, nach dem gefeierten Debüt *Dystopika* (2024). Die Band wurzelt im Geist des Siebziger-Prog, schöpft aus dem spacigen, atmosphärischen Erbe von *Pink Floyd* und *Eloy*, mit *ELP*-Anklängen in den Keyboards, nicht um zu kopieren, sondern um aus diesem Erbe Neues zu schaffen: dunkle, kosmische Atmosphären unter Führung von Hammond und Moog, hochfliegende Gitarrensoli im Stil von *Gilmour* und eine Rhythmusgruppe, die jeden Flug erdet, Gefühl und Atmosphäre immer vor Virtuosität. *Elis Casado* spielt Orgeln, Synthesizer und Klavier und singt, *Manu Magdaleno* spielt E-Gitarre und singt, *Yul Bakero* Bass und *Ricar Fernández* Schlagzeug und Percussion. Vier Stücke in gut 41 Minuten: das 21-minütige *Red Lands*, *Intermezzo*, *South Cathedral* und *The Three Gates*. **Symphonischer Prog Rock** mit **Space Rock**-Weite, ein starker Name der neuen spanischen Prog-Szene. Die Zeit zerbricht, die Orgel hält sie zusammen.
 
 ::genre::symphonic prog rock, space rock
+
+### nothing3000 - hypnosis hologram
+
+„Ist die Blume, die wir im Regal betrachten, dieselbe, an die wir uns beim Spaziergang erinnern und von der wir später im Morgengrauen träumen?“ Mit dieser Frage schickt das polnische Projekt *nothing3000* sein instrumentales Metal-Werk ins Rennen, aufgenommen um die Wende von September zu Oktober 2026. Zwei Stücke in gut 15 Minuten, *hypnosis* und *hologram*, zusammen der Titel. Hypnotischer **Post Metal** mit **Alternative-Metal**-Kante, rein **instrumental**. Eine Blume, zwei Stücke, drei Bewusstseinszustände.
+
+::genre::post metal, alt metal, instrumental
 
 ### Pat's Alternative Bus Tour - The Big Light
 
