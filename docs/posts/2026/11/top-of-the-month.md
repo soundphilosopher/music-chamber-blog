@@ -4,7 +4,6 @@ categories:
   - Top Lists
   - Recap
 ---
-<!-- markdownlint-disable MD013 MD026 MD030 MD033 -->
 
 # Top 15 - November 2026
 

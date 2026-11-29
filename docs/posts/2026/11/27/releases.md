@@ -1,12 +1,11 @@
 ---
 date: 2026-11-27
 pin: true
-bandcamp: true
+bandcamp: false
 categories:
   - Releases
 ---
 
-<!-- markdownlint-disable MD026 -->
 # Releases! Releases! Releases!
 
 ## Friday
