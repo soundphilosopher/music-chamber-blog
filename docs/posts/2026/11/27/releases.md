@@ -6,6 +6,7 @@ categories:
   - Releases
 ---
 
+<!-- markdownlint-disable MD026 -->
 # Releases! Releases! Releases!
 
 ## Friday
