@@ -816,6 +816,12 @@ Das „schrulligste Popduo Deutschlands“ öffnet sein Poesiealbum: *Zweilaster
 
 ## Earlier the week ...
 
+### Almost Cherry - Traitors
+
+Der Albumtext besteht aus dem Albumtitel, die Bio aus den Worten „i am not music“: *Almost Cherry* aus Sydney lassen lieber die Musik reden, und das tut sie reichlich, denn mehr als ein Dutzend Veröffentlichungen stehen allein 2026 zu Buche. *Traitors* bringt acht Stücke in gut 50 Minuten **Electronica**, von *Black Box* (7:11) über *Last to Live*, *Oh! So Sweet*, *Capital Punishment* und das zwölfminütige *Fortuna* bis zu *Schadenfreude*, dem kurzen Titelstück (2:21) und *Chemtrails* (9:22), das am 20. November schon als eigene Veröffentlichung erschienen war. Produktion, Keyboards, Coverfoto und Art Direction übernimmt Almost Cherry selbst. Wer „i am not music“ sagt und trotzdem 50 Minuten liefert, hat Humor.
+
+::genre::electronica
+
 ### Apocalypse Conspiracy - RELENTLESS
 
 Thrash aus Portimão an der Algarve, und zwar ohne Sonnenbrand: *Apocalypse Conspiracy* eröffnen *RELENTLESS* mit *Bloodshed*, das von der Ardennenoffensive im Zweiten Weltkrieg erzählt, von Kälte, Winternächten und Bruderschaft an der Front, aber auch von der Sinnlosigkeit des Ganzen. Die Texte schreibt *Pedro Marreiros*, die Musik die Band, aufgenommen wurde in den Leviathan Recording Studios von *Matthew Alexander* und *Sebastian Matias*, produziert, gemischt und gemastert hat *Alexander*. Neun Stücke in 38 Minuten: *Revolution*, *Leave no men behind*, *Greed*, *Day of Infamy*, *Deadmen´s Army*, *Democracy Fails*, *Warmageddon* und der Titeltrack folgen. Klassischer **Thrash Metal**, unerbittlich, wie der Titel verspricht.
@@ -893,6 +899,12 @@ Japanische Dämonen und australische Wasserlöcher auf einer Platte: *Celestial 
 Inspiriert, so dankt *José María*, von der unlogischen Kreatur in den Wäldern von Ourense: *Corteza Inhumana* aus Vigo spielen Black/Thrash und singen auf *Criatura Ilóxica* auf Galicisch von einem Planeten im Todeskampf, von vergiftenden Beziehungen, von beißender Kälte und von der titelgebenden Kreatur, die plündernd über Erde und All zieht. Acht Stücke in 42 Minuten: *Planeta Agonizando*, *Inconforme*, *Tóxico*, der Titeltrack, *Todxs Están Mortxs II (Resurrección no Frenopatiko)*, *Combatendo o Frío*, *A Derradeira Mutación* und zum Schluss ein Cover, *No Pazo Derruído da Existencia* von *Xerión*. **Blackened Thrash Metal** mit klassischem **Thrash**- und Heavy-Metal-Antrieb. Die Kreatur ist unlogisch, die Riffs sind es nicht.
 
 ::genre::blackened thrash metal, thrash metal
+
+### Dafne Castañeda - Solarpunk
+
+Eine neue Ära, in Lima ausgerufen: *Dafne Castañeda* legt mit *Solarpunk* bei *Catenaria Discos* elf Stücke in gut 42 Minuten **Electronica** vor, mit spanischen Titeln wie *Cielo azul*, *Corazones*, *Estrella fugaz*, *Nueva era*, *Guitarra sucia*, *En tus ojos*, *Posguerra*, *No es real*, *Promesa*, *Que trae la puerta* und zum Schluss *Que hago conmigo*. Alle Stücke hat Castañeda komponiert; *Daniel Quiñones* hat gemischt, gemastert und die Produktion geleitet und bei sieben Stücken Produktion, Arrangements und Sounddesign übernommen, bei vier weiteren (*En tus ojos*, *No es real*, *Promesa*, *Que hago conmigo*) produzierte und mischte *Myneza Morales* vor und gestaltete den Klang. Das Album *Posguerra* erschien 2020, 2022 folgte die Single *IMPRO 8*. Am Ende steht die ehrliche Frage *Que hago conmigo*: Was fange ich mit mir an?
+
+::genre::electronica
 
 ### Decolonize Your Mind Society - A Final Invitation To An Uncompromising Acrobatic Beam *
 
