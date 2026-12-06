@@ -54,7 +54,7 @@ Altägyptische Totenriten als Black Metal: *Amenhotep* aus Kärnten nennen ihren
 
 ::genre::atmo black metal, black metal
 
-### Andrew Danforth - See the Space as New
+### Andrew Danforth - See the Space as New *
 
 Posaune trifft Moog: *See the Space as New* ist das neue Album des Posaunisten und Komponisten *Andrew Danforth* aus Brooklyn, bei *Adhyâropa Records* (ÂR00218). Danforth stammt aus Indianapolis, hat Jazz an der Indiana University studiert, mit Big Bands, Popkünstlern, Broadway-Shows und dem Indianapolis Symphony Orchestra gespielt, in dem sein Vater seit 37 Jahren das Horn anführt. Nach dem traditionelleren *Homegrown* wird es hier rockiger und elektronischer: ein futuristischer Mix aus progressivem **Modern Jazz**, **Jazz Fusion**-Anteilen, Rock und Elektronik, also mit zwei Gitarren (*Spencer Hoefert* und *Logan Butler*), Bässen (*Isaac Beaumont*), Schlagzeug (*Jay Sawyer*) und Synthesizer, den Moog Matriarch spielen Danforth und *George Schatzlein*, der auch Sounddesign macht, ebenso *Chris Botta*. Neun Stücke in gut 45 Minuten, vom Titelstück über *Dealing*, *Leader*, *Mr. Andrew*, *Exhausted*, *Dry March* und *Unlucky* bis zur *Meditation for Cubby*. Co-produziert haben Schatzlein, Botta und *David Gibson*, gemastert hat *Alex De Turk*. Wer die Posaune für ein altmodisches Instrument hält, hat noch keinen Moog daneben gehört.
 
@@ -131,12 +131,6 @@ Polnische Rap-Strophen über Live-Gitarren: *Blaze Dogs* aus Warschau stellen ih
 *Jordon Zadorozny* nennt Pembroke, Ontario seine Heimat, und von dort kommt *Blinker the Star*, sein kanadisches Alt-Rock-Projekt mit Neunziger-Hooks, schimmernden Shoegaze-Flächen und New-Wave-Glanz. Auf *All Over Creation* spielt er Gitarre, Gesang, Bass, Synthesizer, Percussion, Mandoline und Kontrabass selbst und hat das Album auch im Skylark Park in Pembroke produziert, aufgenommen und gemischt; das Mastering kam von *Nigel Palmer*, das Artwork von *Vic Malang*. Dazu spielt *Levi Post* Schlagzeug, *Bob Wilcox* und *Michael Dulin* Gitarre und Gesang (*Dulin* auch Klavier und Synthesizer), *John Fields* Synthesizer, Gitarren, Percussion und Klavier, *Jarek Leskiewicz* Gitarren, FX, Synthesizer, Gesang, Mandoline, Banjo und Cigar-Box, *Sara Elizabeth Dulin* singt, *Aleisha Nesbitt* spricht Texte, und *Nicholas Carriere* spielt das Gitarrensolo bei *Following Neptune*. Die Titelnummer (die auch *Nesbitt* mitgeschrieben hat) war schon im November als Single draußen. Sieben Stücke in gut 31 Minuten: *All Over Creation*, *Party's Over Captain*, *Birds Of Fire*, *One More Candied Nut* (mit *Pedersen* geschrieben), *The Matrix Of Rock'n'Roll*, *Following Neptune* und *The Marble Faun*. **Alternative Rock** mit **Shoegaze**-Dunst und **Indie Rock**-Herz. Ein Ein-Mann-Orchester mit viel Besuch.
 
 ::genre::alt rock, shoegaze, indie rock
-
-### Bloodlines - To a Thousand Generations
-
-Elf Stücke in gut 34 Minuten, und kaum eines ist länger als vier Minuten: *Bloodlines* aus Brownsville, Texas, werfen auf *To a Thousand Generations* **Deathcore** und **Metalcore** zusammen und kommen auf dem Label *Facedown Records* heraus. Es geht los mit *So Much To Lose* und *Cycle Of Insanity*, dazwischen liegen *Heretic*, *Exclusion & Embrace*, das kurze *Echoes*, *Where Do I Go From Here?*, *Dark Mirror*, *Freefall* und *Are You Ready?*, und gegen Ende gibt es in *Revivalist* einen Gastauftritt von *For Today*, bevor *Kingdom* den Deckel zumacht. Die Ausrichtung ist christlich. Kurz und dicht.
-
-::genre::deathcore, metalcore
 
 ### Boxplot - In Need Of Urgent Care
 
@@ -570,12 +564,6 @@ Eine Überraschungs-EP, solange das Album noch wartet: *Leoniden* aus Kiel haben
 
 ::genre::post hardcore, post punk, indie rock
 
-### Léa Doffey - Carriça
-
-Ein Zaunkönig als Namensgeber: *Carriça* ist portugiesisch für den Zaunkönig, einen der kleinsten Singvögel Europas, und verweist auf den portugiesischen Großvater von *Léa Doffey*. Die 23-jährige Schweizerin aus Bellmund bei Biel, Finalistin der letzten *Star Academy* (Gewinnerin war *Ambre*), legt mit *Carriça* ihr allererstes Studioalbum vor, das am selben Tag erschien wie *Ambres* *Victoria*; es kommt von *Indifférence Prod*, der Firma von *Vitaa*, *Slimane* und *Amel Bent*. Vorab erschienen sind *Dis-moi* (die erste Single im August, ihr Videoclip kam auf fast eine halbe Million Aufrufe), *Mâl(e) accompagnée* (September, mitgeschrieben von *Vitaa* und *John Mamann*) und der Titelsong (20. Oktober); zuvor hat sie in der Pariser Accor Arena für die *Pussycat Dolls* eröffnet. Vierzehn Stücke in gut 39 Minuten: *Carriça*, *Dis-moi*, *Mâl(e) accompagnée*, *Où tu es*, *Refaire l'histoire*, *TROP*, *Dans le vide*, *Tout tenter*, *Passionnée* (eine Liebeserklärung an die Musik), *La rose et les épines*, *Perdu le goût*, *Mon gars sûr*, *Lionne* und *Le problème*. *Lionne*, *TROP* und *Dis-moi* sind die tanzbaren Momente, *Carriça* und *Refaire l'histoire* haben lateinamerikanische Anklänge, *La rose et les épines* französischen R&B und dezente Elektronik, und *Tout tenter* und *Perdu le goût* rufen den Weg durch die Star Academy zurück. Es geht um Verletzlichkeit, Stärke gegen Sensibilität und die Liebe zur Musik; dazu schrieb sie auf Instagram, sie habe viel von sich hineingelegt, ihre Erinnerungen und Gefühle und Dinge, die sie nicht immer in Worte fassen konnte. **Electropop** mit **Latin Pop**-Akzenten und **R&B**-Rhythmen, zuckersüß, introspektiv und mit leiser Nostalgie. Ein kleiner Vogel mit großer Plattenfirma im Rücken.
-
-::genre::electropop, latin pop, r&b
-
 ### Mannkvern - The Harlot's Wake
 
 Acht Stücke in gut 46 Minuten und eine Platte, die ihre Singles schon vorgelegt hat: *Mannkvern* legen mit *The Harlot's Wake* bei *Wormholedeath Records* ihr Album vor, mit *Woe Betide You*, *The Former Things Have Passed Away*, *Tempelets Barn*, *Masochistic Displeasure*, *Avgrunn*, dem Titeltrack, *Send Your Sons to Bury Your Daughters* und *The Crystal Palace*; die drei Stücke *Send Your Sons to Bury Your Daughters*, *Tempelets Barn* und *For the Former Things Have Passed Away* waren vorab als Singles zu hören. **Blackened Death Metal**, schwer und düster. Vergangenes soll vergangen sein, nur die Riffs bleiben.
@@ -845,12 +833,6 @@ Die ersten Experimente mit einem neuen Live-Elektronik-Setup: *Smadj* (Oud und E
 Es begann mit Stille: *SOAK*, also *Bridie Monds-Watson* aus Derry, litt an einer Autoimmunerkrankung, die das Singen unmöglich machte, und aus dieser Abwesenheit von Klang ist das vierte Album *decembers* entstanden. Auf die Frage nach dem Kern sagt SOAK: „In a way, I think decembers is about forgiveness.“ SOAK kehrt immer wieder zu einem Satz aus *Thomas Wolfes* *You Can't Go Home Again* zurück und wollte ihn widerlegen; am Ende stand die Erkenntnis, dass man sich auf den Rest des Lebens einlassen muss. Die neun Stücke bei *Rough Trade Records*, zusammen knapp 35 Minuten **Indie Folk** und **Indie Rock**, führen durch Amerika, über frostglänzende Wege in Dublin bei Nacht, auf die Suche nach einem Meteor in Portugal und zurück nach Derry: *decembers*, *death valley fridge magnet*, *speed*, *woodstock*, *minus 3*, *subaru*, *backroads*, *transmitter park* und *closing down*. *death valley fridge magnet* war im Juni als Akustikballade vorab zu hören, das Titelstück gilt als wiegend und folkloristisch und fängt das Thema Vergebung ein. Zuvor erschienen *Before We Forgot How to Dream* (Mercury-nominiert), *Grim Town* (2019) und *If I Never Know You Like This Again* (2022). Im Februar 2027 geht es auf Headliner-Tour durch Großbritannien und Europa, unter anderem nach Berlin.
 
 ::genre::indie folk, indie rock
-
-### Solus Static - A Glittering Shopping Mall / A Sparkling Sandy Beach
-
-Zwei Alben in einem: Die ersten elf Stücke sind *A Glittering Shopping Mall*, die zweiten elf *A Sparkling Sandy Beach*, ein Schnappschuss aus guten Zeiten, in denen alles nur aus Einkaufszentren und Stränden bestand. *Solus Static* aus Kalifornien baut daraus 22 kurze Stücke in knapp 55 Minuten **Vaporwave** und **Ambient**: *Honestly I'm Just Here for the Wetzel's Pretzel*, *A Girl Can Window Shop*, *Mall Ambience*, *Getting Slushies* (7:32), *DANCE BABY!*, *ACTION!*, *Paradise*, *Crystal Shores*, *Seaside Scenery*, *Crusin' the Coast* und *Bay FM*. Gäste sind *Brain Freeze* auf *Tokyo Bay* und *Fedora* auf *Downtown New York*, *Son of Zugg* hat *ACTION! PT.2* mitproduziert.
-
-::genre::vaporwave, ambient
 
 ### Stanley Welch - Songs About Women
 
