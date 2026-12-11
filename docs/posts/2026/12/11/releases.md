@@ -1,7 +1,7 @@
 ---
 date: 2026-12-11
-pin: false
-bandcamp: false
+pin: true
+bandcamp: true
 categories:
   - Releases
 ---
