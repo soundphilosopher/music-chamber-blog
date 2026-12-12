@@ -412,12 +412,6 @@ Erde und Luft zuerst, Feuer und Wasser folgen: *Herba Mate* aus Ravenna kommen m
 
 ::genre::indie rock
 
-### Immanifest - Verstärkung
-
-Vier Stücke, knapp 28 Minuten: *Immanifest* aus Tampa, Florida, seit 2008 aktiv und sonst bei *The Artisan Era* zu Hause, legen nach der EP *Qliphotic* (2010) und dem Album *Macrobial* (2019) die EP *Verstärkung* vor. Die Besetzung: *Eldrik Bloodaxe* am Gesang, *Asgrim* an Gitarre und Gesang, *David Belmonte* an der Gitarre, *Rob Thoth* an Bass und Gesang, dazu Keyboards. Die Stücke heißen *Miracle Weapon*, *Escape Defeat*, *Totenkopf* und *Ultimate Victory*, alle zwischen sechs und knapp acht Minuten lang. **Symphonic Black Metal** mit **Death Metal**-Wucht, orchestral und technisch.
-
-::genre::symphonic black metal, death metal
-
 ### in:tides - in:tides *
 
 Ohne ein einziges Wort, und trotzdem Kopfkino: *in:tides*, ein Post-Rock-Quartett aus Glasgow, legen nach zwei EPs, *Yours is the Earth* (2014) und *Silent Dusk* (2020), ihr erstes Album vor, selbstbetitelt und erschienen beim schottischen Label *Ripcord Records*. Es bewegt sich zwischen gegensätzlichen Gefühlen, in ständigem Fluss aus steilem Anstieg und dramatischem Fall. Acht Stücke in gut 47 Minuten: *Procession* beginnt mit spannungsvollem Schlagzeug, grollendem Bass und flatternden Gitarren wie ein Marsch, *Apparitions* schimmert traumartig wie frühe *Mogwai* und wird zur Mitte hin hoffnungsvoller, *Dust* bringt zärtliche Melodien, Shoegaze-Wellen und ein raues Finale, *Patterns In The Noise* wächst aus Ambient-Texturen zum Crescendo, das achteinhalbminütige, schon vorab veröffentlichte *A Reverie* ist das Epos der Platte, mit rückwärts laufenden Gitarren, einer Staccato-Passage nah an *Explosions In The Sky* und einem Finale mit einer gehörigen Prise Mogwai, *Solace* ist einer der bewegendsten Momente, hoffnungsvoll und fast romantisch, *Cianalas* entfaltet eine keltische Melodie von leiser Schönheit, bevor ein mächtiger Sturm losbricht, und *Samsara* schließt mit Schlagzeug-Backbeats und verglühendem Feedback. **Post-Rock** mit Shoegaze-Schleiern und Soundtrack-Qualität, rein **instrumental**, mit *This Will Destroy You*, *Caspian*, Mogwai und Explosions In The Sky als Vorbildern. Gezeiten, die langsam steigen und alles mitnehmen.

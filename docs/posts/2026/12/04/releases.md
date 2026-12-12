@@ -610,6 +610,12 @@ Schnell, melodisch und tief im knisternden, besessenen Black Metal der zweiten W
 
 ::genre::symphonic black metal, prog black metal
 
+### Nekyian - Impure Stargazing
+
+Wer bei *Nekyian* mitspielt, bleibt ein gut gehütetes Geheimnis: Fest steht nur Trondheim, dazu enge Bande zum Umfeld des Labels *Terratur Possessions*. Man darf sich also eine Art Supergruppe im Dunkeln vorstellen, bei der niemand den Lichtschalter sucht. Das Debüt *Impure Stargazing* verspricht **Black Metal** ohne Samthandschuhe und hält das knapp 35 Minuten lang durch, oft mit schiefen, nervösen Gitarren Richtung **Dissonant Black Metal**. *Hemloch* eröffnet mit Höchstgeschwindigkeit, *Hykler* (norwegisch für Heuchler) treibt das Chaos noch weiter, *Timeless and unbound* bremst auf Doom-Tempo herunter und schiebt fast thrashige Passagen nach. Das achteinhalbminütige *Hevn* („Rache“) verbeugt sich besessen vor *Deathspell Omega* und der isländischen Schule, bevor *Majestic desolate being* mit Black-Thrash nach Art der frühen *Aura Noir* zu den Wurzeln zurückkehrt. „Sin begets sin begets sin begets sin“, lautet das Motto dazu, Cover und Logo stammen von *Metastazis* aus Paris. Sterne gucken geht auch romantischer, aber selten so schmutzig.
+
+::genre::black metal, dissonant black metal
+
 ### New Hate Rising - 6XII6
 
 Zwanzig Jahre Hardcore aus Stendal: *New Hate Rising* gibt es seit 2006, und mit *6XII6* gibt es zum Jubiläum neue Musik bei *Dead Serious Recordings*, acht Stücke in gut 22 Minuten: *6XII6*, *Back Again*, *Slow Down*, *Family 2026*, *Danger Zone*, *Doomscrolling*, *Good Die Young* und *High Noon*. **Hardcore Punk**, schnell, laut und ohne Umwege. Das Programm heißt Vorwärtsgang.
@@ -898,6 +904,12 @@ Eine belarussische Band in Warschau: *Syndrom Samazvanca*, *Uladzimir Liankievi�
 
 ::genre::psych rock, garage rock
 
+### The Bligëts - Hüperion
+
+**Progressive Rock** mit Trompete und Flügelhorn statt Keyboardburg: *The Bligëts* stammen aus dem ungarischen Szentendre, waren einst Gastgeber eines Fusion-Clubs und haben sich mit *Hüperion* gründlich neu erfunden. Das Programm gibt es auch auf der Bühne, etwa im heimischen Barlang („Höhle“), und es erzählt eine Geschichte quer durch die Genres. Auf dem Album bei *Tom-Tom Records* ist sie wie ein Theaterstück gebaut: Prolog, vier Akte, Epilog, dazwischen das Titelstück, *Maelstrom*, *Cockroach* und *Spacer's Chant*, alles in 38 Minuten. *Kristóf Szurmai* spielt Gitarre und hat mitproduziert, *Patrik Sebestyén* bläst Trompete und Flügelhorn, *Brúnó Barakonyi* spielt Bass, *Ákos Imre* Schlagzeug. *Balázs Antalfy* ist im Prolog zu Gast, *Holt Lenszkij* in den Akten zwei bis vier. Dass auch die Kakerlake ihren Auftritt bekommt, ist nur fair: Die überlebt ja bekanntlich jeden Akt.
+
+::genre::prog rock
+
 ### The Circling Sun - Orbits Pt. 2 *
 
 Die kleine, bewegliche Jazzwelt Neuseelands gleicht oft einem Geflecht überlappender Kreise, und *The Circling Sun* aus Auckland sind ein stabiler Kern darin: *Orbits Volume 2* hat exakt dieselbe Besetzung wie das Mutteralbum *Orbits* (2025), mit den Flötisten und Saxophonisten *Cameron Allen* und *JY Lee*, Keyboarder *Joe Kaptein*, Schlagzeuger *Julien Dyne*, Bassist *Ben Turua*, Multi-Bläser *Finn Scholes* und Synthesizer-Mann *Kenny Sterling* (mit *Cory Champion* als Gast am Synthesizer) sowie dem *Love Affinity Choir*. Auf sieben Stücke in gut 41 Minuten kommen vier bislang unveröffentlichte Aufnahmen aus denselben Sessions und drei, die zuvor nur digital erschienen waren (*Flora and Fauna*, *Realms* und *Bliss Pt. 2*), bei *Soundway Records*. Wer schon an den früheren Alben *Spirits* und *Orbits* und ihrem abenteuerlustigen **Spiritual Jazz** Freude hatte, bekommt dieselbe emotionale und spirituelle Reichweite: *Yard* steigt auf wie ein großes Ensemble mit Chor im Geist von *Sun Ra*, in *Realms* wird die Flöte (Allen, meditativ und soulig) wieder in ihre Rechte gesetzt, und in *Leaf* sorgen Kapteins weiträumiges Spiel und ein herrlich holziges Tenorsaxophon für eine wunderbar träge Stimmung. *Realms* und *Leaf* gelten als die Höhepunkte und nehmen sich alle Zeit der Welt, während *Three Faces* und *The Letter* die Stimmung fortsetzen und *Bliss Pt. 2* funkig, lateinamerikanisch angehaucht und von Percussion getrieben ist. Geschrieben haben vor allem Dyne und Allen, teils zusammen oder mit anderen, und doch ist es ein Ensemble unter Gleichen. Gemastert wurde im Carvery Studio in London, das Artwork stammt von *Matt Hunter*.
@@ -928,6 +940,12 @@ Zwanzig kurze Stücke über Frauen, Nähe und Distanz: *SUSPENSION OF DISBELIEF*
 
 ::genre::garage punk, punk rock
 
+### The Vomiting Dinosaurs - Back in Barf
+
+Der Bandname lässt Kindergeburtstag vermuten, die Texte eher Umweltausschuss. *The Vomiting Dinosaurs* aus Winchester, Virginia, sind zu zweit, *Ryan Auvil* an Gitarre und Mikrofon, *Wyatt Vaught* am Schlagzeug, und prügeln auf *Back in Barf* elf Stücke **Grindcore** und **Death Metal** in knapp 24 Minuten durch. *Waves of Waste* ertrinkt im Plastikmüll der Ozeane, *Slaughterhouse 5000 (Lakes of Shit)* rechnet mit der Massentierhaltung ab, *Honor Apathy* mit MAGA-Mützen, Impfgegnern und allen, die Muslimen misstrauen, und *Bruiser Cruiser* mit Trollen, die aus dem Keller heraus Hass verbreiten. Dazwischen bleibt Platz für Skateboards auf Leben und Tod (*Board to Death*) und für Zombies, die nach Gehirn verlangen (*2-4-5 Trioxin*). Aufgenommen hat *Vaught* im Cavernous Realm, gemischt *Noel Mueller*, das Layout stammt von *Jessica Sayers*. Gewidmet ist das Album *Nathan* (1985–2026). Unter all dem Lärm steckt eine Menge Haltung, und ein Gruß an jemanden, der fehlt.
+
+::genre::grindcore, death metal
+
 ### Thor Kissing - guitenstreken
 
 Das 21. Hauptalbum und noch immer kein Stillstand: *Thor Kissing* aus den Niederlanden legt mit *guitenstreken* („Streiche“) vierzehn Stücke in knapp 44 Minuten **Indie Pop**, **Indietronica** und **Synth Pop** vor, die Hälfte davon mit niederländischen Titeln wie *uw vleugels*, *bloemen van mij*, *zoef gaat de pizzakoerier, hup door de stad* oder *de leerschool van het leven* (mit *Abel Natürlich*), dazwischen *chansons*, *it's my real name, for real*, *longing for the rain to fall*, *kleinstrumentaal #8*, *theme from guitenstreken*, *bemoeials*, *bob the man*, *lustrum later*, *tv years* und *disco 54 mk 2*. Das Album erscheint bei *Petrol Candy Records* in Zusammenarbeit mit *Stichting Holland*. Alle Stücke wurden von Thor Kissing produziert und gespielt; Musik und Texte stammen ebenfalls von Thor Kissing, mit Ausnahmen: die Stücke drei und vier schrieb und produzierte *Bommie Talans*, bei *longing for the rain to fall* steuerte *Diana van Rijn* Zusatztexte bei, *bob the man* hat Musik und Zusatztexte von *Peter Witteman*, und *de leerschool van het leven* stammt von *Jules de Corte*, mit Klavier von *Abel Tuinstra*. Das Coverfoto machte *Leo van der Kleij*.
@@ -957,6 +975,12 @@ In einer digitalen Welt, die vom Netzwerk beherrscht wird, entdeckt ein einsamer
 Wandgroße Gitarrenwogen, schwermütiger Berg-Dirge und experimentelle elektronische Texturen: *U.S. Christmas* aus Marshall, North Carolina, früher auf Labels wie *Relapse* und *Neurot* und auf Bühnen mit *Baroness*, *Yob* und *Hawkwind*, treiben ihren Klang nach *Cannibals Of Unaka* (2025) weiter in neue Gebiete. Als Einflüsse nennt die Band *Popol Vuh*, *Wovenhand*, *Savage Republic*, *Grails* und *Crazy Horse*, als Konzepte Hermetik und Folk Horror der Appalachen. *Michael Corwin*, *Nate Hall*, *Tony Plichta* und *Graham Scala* sind die Band, mit *Sera Timms* (Gesang bei den Stücken 1 und 3) und *Jed Willis* (Pedal Steel bei 2 und 4) als Gästen. Vier Stücke in gut 63 Minuten **Space Rock**, **Psychedelic Rock** und **Noise Rock**: *Marrow Of Terrible Dreams* (10:51), *A Crown In Search Of Thorns (Hiraeth)*, das 13-minütige *Altar Light* und *The Beauty Spot (36.13385, -82.33326)*. Die ersten hundert Exemplare enthalten ein Bonusalbum mit experimentellen Neufassungen im Sinne von *Carl Jungs* Schatten-Konzept. Produziert hat Scala, aufgenommen von *Amos McGregor* in Marshall Sound, gemastert von *Jack Control*, das Artwork stammt von *Luke Whitlach*. Weihnachten fällt aus, die Gitarrenwände nicht.
 
 ::genre::space rock, psych rock, noise rock
+
+### Umbra Conscientia - The Shine of Thagirion
+
+Thagirion ist in der Kabbala der Schatten der göttlichen Schönheit: falscher Glanz, der alle Bewunderung einsammelt und nichts zurückgibt. Kennt man aus sozialen Netzwerken. *Umbra Conscientia*, seit 2018 zwischen Costa Rica und Deutschland aktiv, machen daraus bei *Terratur Possessions* ihr drittes Album und ihr bislang erdrückendstes. **Black Metal** in der Tradition der zweiten Welle, mit kristallin schimmernden, verstimmt wirkenden Tremologitarren, also auch **Dissonant Black Metal**, und einem Schlagzeug, das kaum Luft zum Atmen lässt. Nach dem instrumentalen *Foreshadowing* walzen *Extinguisher of the sun*, *Solace denied* und *Spiritual drought* alles platt, *We summon thee* ist mit gut sieben Minuten das längste Stück und torkelt schön knapp neben dem Gleichgewicht, *Throne of fear* hat die fiesesten Riffs, und *El resplandor de Thagirion* bremst zum Abschluss ab und lässt der Stimme mehr Raum. Die Artworks stammen von *Dávid Glomba*. 37 Minuten Platzangst, und der Notausgang ist aufgemalt.
+
+::genre::black metal, dissonant black metal
 
 ### Uredda - Nüwa Mends The Sky *
 
@@ -999,6 +1023,12 @@ Düstere Wiegenlieder, große Revers-Gitarren und ein Jahrmarkt der musikalische
 Sechs Stücke in gut zehn Minuten und ein Selbstverständnis, das in zwei Worten steht: „Not subtle“. *Why Patterns* aus London empfehlen sich für Fans von *Gilla Band*, *KEN Mode*, *Fantomas* und *Lightning Bolt* und feuern auf *CANINE* **Noise Rock** und **Punk Rock** in Kurzform ab: *Love Me Tender* (2:18), *Violence* (1:07), *Comic Sans*, *Unicycle Emptiness*, *Hotwheels sisyphus* und *Hoch Hech*. Die „Mouth Sounds“ liefert *Doug Norton*, die „String Sounds“ *Seb Tull*, die „Drum Sounds“ *Dan McClennan*; aufgenommen, gemischt und gemastert hat *Wayne Adams* bei Bear Bites Horse, das Artwork stammt von *RF Pangborn*.
 
 ::genre::noise rock, punk rock
+
+### Winslow, T.R.A.C. - See Through Distortions
+
+Zwei Amerikaner schleichen sich in die Drum-&-Bass-Szene ein, lernen Sprache und Bräuche der Einheimischen und setzen sich dann zusammen wie *Voltron*: So erzählen *Winslow* und *T.R.A.C.* ihre Geschichte selbst. Der eine, Produzent, DJ und Multiinstrumentalist aus St. Louis, lebt inzwischen in Glasgow, der andere ist ein MC aus Brooklyn, aufgewachsen mit *A Tribe Called Quest*, *Wu-Tang Clan* und *Pete Rock*. Auf *See Through Distortions*, dem gemeinsamen Debütalbum bei *Spearhead Records*, treffen sich **Drum & Bass** mit viel Seele und **Hip-Hop** der goldenen Ära auf Augenhöhe. Persönliche Texte rahmen das Ganze, von *Anxiety Strikes* bis *Anxiety Strikes Back*, dazwischen liegen *Empty Roads* mit *Frank H Carter III*, *Greatest Thing Ever (N.A.I.A)*, *TRUE STARS* und *Swazy*, während *Rock The Planet* und *Saturday Vibes* einfach nur Spaß haben wollen. Elf Stücke, 45 Minuten, und die Angst schlägt zwar zurück, hat gegen diesen Groove aber schlechte Karten.
+
+::genre::d&b, hip hop
 
 ### Wisdom in Chains - Test Me
 
@@ -1043,12 +1073,6 @@ Eine Platte als Abschied: *BAR4, The Last Take* ist eine Hommage an *Bara Ravalo
 Das selbstbetitelte Debüt der Rockband aus Lima, mit sechs **Instrumental**stücken: Anfang 2026 aufgenommen, live in einem kleinen Raum mit gemeinsam gespielten Gitarren und Schlagzeug, um den natürlichen Klang einer Band im selben Raum einzufangen, danach kamen weitere Gitarren, Bass und anderes dazu. Geschrieben, aufgenommen, produziert, gemischt und gemastert hat *Liam Christopherson* (Gitarren, Bass, tibetische Klangschale und „additional stuff“), mit 16 Jahren, im Back Door Studio in Lima, in einem engen Raum, mit *Valentino Saavedra* am Schlagzeug, *Kevin Christopherson* an der Percussion (Stück 5) und *Nacho Osores* mit einer zusätzlichen Basskomposition (Stück 6). Sechs Stücke in gut 28 Minuten **Heavy Psychedelic**, **Desert Rock** und Fuzz: *Morning... Badlands*, *Casper*, *Arroyo*, *The Drought*, *The Man and the Caravan* und *Launcher*. Mit 16 so viel Fuzz im Gepäck: früh übt sich.
 
 ::genre::heavy psych, desert rock, instrumental
-
-### Anéantix - Domination d’une terre condamnée
-
-Im Keller von Gabs Eltern, live, an drei Tagen im April 2026: So ist *Domination d'une terre condamnée* von *Anéantix* aus Québec City entstanden. Die Band beschreibt sich als Crusty-Death mit Stenchcore-Anklängen: *Nate* trommelt und schreit (und hat die französischen Texte geschrieben), *Simon* und *Gab* spielen Gitarre, *Max* Bass; aufgenommen und gemischt hat das Studio Urubu, das Cover (Malerei und Logo) stammt von *Ghastly McNasty*, das Mastering von *jack*. Neun Stücke in gut 31 Minuten: *Prélude d'une extinction forgée*, *L'enclume fragmentée*, *Post-humains nécrotiques*, *Destitution*, *Faction de l'ombre*, *Restitution (de la nature)*, *Anthropophagie conséquentielle*, *Bombardements* und *Le déclin des années antiques*. Im Begleittext geht es um ein „symbiotisches Post-Humanes“: Mensch und Natur brauchten einander zum Überleben, nachdem der eine den anderen zuvor überausgebeutet hatte. **Crust** und **D-Beat** mit **Death Metal**-Dreck. Der Elternkeller bleibt eben der älteste Proberaum der Welt.
-
-::genre::crust, d-beat, death metal
 
 ### Apes of God - God’s Death & the Void
 

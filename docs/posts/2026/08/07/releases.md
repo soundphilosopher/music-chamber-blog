@@ -40,12 +40,6 @@ Ein außergewöhnlich talentierter Saxophonist und Komponist, der 2026 als *Lumi
 
 ::genre::modern jazz, post bop, improvisation, instrumental
 
-### Asian Glow - Arin Cot
-
-Ein äußerst einflussreiches, produktives anonymes Soloprojekt, das zu einer tragenden Säule der modernen internationalen Internet-Rock-Underground-Szene wurde. Der Künstler wird weithin dafür gefeiert, dass er die Grenzen der Klangqualität bei Heimaufnahmen erweitert und traditionelle Songstrukturen aufbricht. Lo-Fi-**Indie-Rock**, experimenteller **Bedroom-Pop**, **Shoegaze** und ausgefallene Elektronik. Sich auf dieses Album einzulassen, fühlt sich an, als würde man einen brillant überfüllten, hyperaktiven digitalen Dachboden erkunden. Die Musik behandelt gemütliche Akustikgitarren und glitchige, knisternde elektronische Elemente wie gleichberechtigte Spielkameraden, die ständig ihre Form wechseln, wenn die Ohren es am wenigsten erwarten. Sie behandelt Themen wie stille Isolation und künstlerische Unruhe mit einer wunderbar verschwommenen, traumartigen Logik, die Schlafzimmermusik in einen riesigen, farbenfrohen Sandkasten purer kreativer Freiheit verwandelt.
-
-::genre::indie rock, bedroom pop, shoegaze, experimental electronica
-
 ### Aspen Sanctum - To Withhold The Need To Conquer *
 
 Ein vierköpfiges Kollektiv, bestehend aus Jared Koons, Jeremy Cronk, Tim Wicklund und Bryan Neterer. Das Projekt distanziert sich von rein traditionellen europäischen Black-Metal-Klischees und lässt sich sowohl spirituell als auch textlich direkt von den wechselnden Jahreszeiten, den regionalen Wäldern und der weitläufigen Landschaft des amerikanischen Mittleren Westens inspirieren. **Midwest-Black-Metal**, **atmosphärischer Black-Metal** und Elemente des **Post-Hardcore** aus dem Mittleren Westen. Dieses Album entführt den Hörer auf eine feurige, frostige Wanderung durch dichte, weitläufige Northwoods-Landschaften. Die Musik verwebt nahtlos massive, tosende Gitarrenverzerrungen und ohrenbetäubende Schreie mit wunderschönen, überraschend warmen melodischen Passagen und knirschenden, vorwärts treibenden Basslinien. Sie fängt das unglaubliche Gefühl ein, wie die ursprüngliche Natur die Kontrolle von der menschlichen Gesellschaft zurückerobert, und bietet eine äußerst aggressive und zugleich zutiefst beeindruckende klangliche Reise.
