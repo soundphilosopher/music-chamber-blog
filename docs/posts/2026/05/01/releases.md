@@ -473,12 +473,6 @@ Ein umstrittenes und gefeiertes irisches Hip-Hop-Trio, bestehend aus Mo Chara, M
 
 ::genre::hip hop, punk rap, acid house, dub, trip hop
 
-### Kommandant / Disiplin / Nova / Wolf Axis / Waexaerg / Gibur - Promethean Vanguard
-
-Eine Zusammenarbeit von sechs extremen Acts, die sich auf die Schnittstelle zwischen Black Metal und Industrial Noise spezialisiert haben. **Black Metal**, **Industrial** und **Martial Ambient**. Dies ist ein extremer Akt des Widerstands gegen eine stagnierende Welt. Es ist kalt, mechanisch und unerbittlich schwer. Wenn du Musik magst, die klingt, als würde in einer Panzerfabrik versehentlich ein Black-Metal-Ritual abgehalten, dann ist dies genau das Richtige für dich.
-
-::genre::industrial, noise, raw black metal
-
 ### Laibach - MUSICK
 
 Ein legendäres Avantgarde-Industrial-Kollektiv, das seit 1980 aktiv ist. Dies ist ihr erstes Studioalbum mit ausschließlich eigenem Material seit "Spectre" aus dem Jahr 2014. **Industrial Pop** und **Electronica**. Das Album wird als ihr poppigstes Werk beschrieben, das sogar Einflüsse aus J-Pop und K-Pop aufgreift. "MUSICK" ist ein sarkastischer Kommentar zur Krankheit der Übersättigung im Zeitalter der KI-gesteuerten Musik. Es ist eingängig, clubtauglich und leicht bedrohlich - man stelle sich eine neonpinke Discokugel vor, die langsam einen digitalen Algorithmus zermalmt.

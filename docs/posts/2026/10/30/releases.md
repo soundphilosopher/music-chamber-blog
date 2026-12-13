@@ -520,12 +520,6 @@ Black Sabbath lassen grüßen, und zwar aus Borlänge: *Laser Dracul* sind *Mick
 
 ::genre::stoner metal, doom metal
 
-### Lord Gallery - Insurrection
-
-Französischer Heavy Metal im Geist der Achtziger, mit Märchen und Geschichte aus der Vendée: *Lord Gallery* aus Palluau erzählen auf *Insurrection* von Aufstand, Bajonetten und Sagenfiguren. Neun Stücke in knapp 44 Minuten, zu allen gibt es Texte: nach dem kurzen Titelstück *Insurrection* folgen *By the bayonet*, *Serpent woman*, *Demonic ride*, *Werewife*, *Grasla*, *Don't come to kill us*, *Ripoche* und *Victorine*. **Heavy Metal** und **New Wave of Traditional Heavy Metal**. Die Band besteht aus *Fabien „Le Lord“* (Gesang, Gitarre), *Titi „Le Roy“* (Gitarre), *Vincent „Le Necromancien“* (Bass) und *Sergeï „Le Bourreau“* (Schlagzeug); das Artwork stammt von *Mario E. Lopez*. Label und Produktion habe ich nicht gefunden. Aufstand mit Nietenarmband.
-
-::genre::heavy metal, nwothm
-
 ### Mastic Scum - Void
 
 Ein Sprung in den Abgrund: *Mastic Scum* aus Wien erkunden auf *Void* Zerstörung, Chaos und existenziellen Zusammenbruch, mit einem geschärften, weiterentwickelten Sound, der die Wurzeln ehrt. Elf Stücke in 39 Minuten, nach dem kurzen *Birth of Emptiness* folgen *Arise // Erase*, *Deathwish*, *D-Termination*, *Thoughtcrime*, *Experience on Obedience* (mit *Mike Kronstorfer* von *Before The Fall*), *Aftermath* (mit *Andy Dude* von *Throwback*), *Synthethic Catharsis* (mit *Sebastian Grihm* von *Cytotoxin*), *Suspicion to Effusion*, *Cut the Nerve* und das sechsminütige *The Avoidance*. **Deathcore** und **Death Metal**, mit Grindcore-Kante: erdrückende Riffs und dissonante Melodien. Aufgenommen, gemischt und gemastert im Grindlab Studio, das Artwork stammt von *Hugo Antonio Teran*. Wer in den Abgrund schaut, bekommt hier gleich die Playlist.

@@ -1231,12 +1231,6 @@ Korallenschnee aus New York: *Instupendo* hat *Coral Snow* komplett selbst kompo
 
 ::genre::ambient pop, electronica
 
-### Killing Twins - Killing Twins
-
-Gegründet am 22. März 2023, und jetzt das selbstbetitelte Debüt: *Killing Twins* aus dem Großraum Vancouver spielen Death Thrash mit schwarzem Rand. Sieben Stücke in gut 26 Minuten: *The Lie*, *Scream for War*, *End of...Days*, *Sacrificial Ritual*, *Sadistic Pleasure*, *False Prophet* und *The Hatred*. **Death Metal** und **Thrash Metal** mit Blackened-Kante. Zwillinge, die man nicht verwechseln möchte.
-
-::genre::death metal, thrash metal
-
 ### Maniac - Forward Onto Annihilation
 
 Western Mass Hardcore, elf Mal in gut 16 Minuten: *Maniac* aus Massachusetts haben *Forward Onto Annihilation* im Sommer 2025 und Winter 2026 im *Sonelab* in Easthampton aufgenommen, das Cover stammt von *Jeff Poleon*, das Layout von *Kyle Niland*. *Bloodletting*, das Titelstück, *Overlord*, *Exile*, *Cult of Death*, *To The Slaughter*, *No Hope For Tomorrow*, *Inferno*, *Unhinged* mit 47 Sekunden, *See You In Hell* und *I'll Take You There*. **Hardcore Punk** mit Metal-Schlagseite. Vorwärts, und zwar ohne Bremse.

@@ -96,13 +96,13 @@ Angefangen hat alles um 2015 mit zwei Akustikgitarren in einem Schuppen: Dort sa
 
 ::genre::hard rock, garage rock, krautrock, punk rock
 
-### Barbara+Marco - EIDOLA
+### Barbara+Marco - EIDOLA *
 
 1981 sang *Barbara Gogan* mit *The Passions* den Hit *I'm in Love with a German Film Star*, an Silvester 2019 folgte auf einer Party die Begegnung mit *Marco Dianese*, und aus hin- und hergeschickten Klängen wurde ein Duo. *EIDOLA*, altgriechisch für Trugbilder und Phantome, entstand 2025 und 2026 in New York, Rom und Mexiko-Stadt, besteht aus nur vier Stücken und nimmt sich dafür fast 38 Minuten. **Trip Hop**, **Ambient** und **Downtempo** ziehen langsam vorbei, dazwischen Gitarren mit einem Hauch Post-Punk. *Coldest Day* stellt die Opernstimme von *Adriana Valdes* neben das Saxofon von *Terry Dame*, in *Terra* verflechten sich die Stimmen der beiden selbst. Das Zentrum bildet *Psicosi Delle 4 E 48*, dreizehneinhalb Minuten nach *4.48 Psychose*, dem letzten Stück der britischen Dramatikerin *Sarah Kane*, stimmlich gestaltet von *Maria Milella*, mit *Frichi* als weiterem Gast: dunkel, nah und angespannt. Danach vertont *What Makes You Sad, My Love?* mit *Johanna Moffitt* und *David Soldier* ein Gedicht von *Gogans* Vater *Conall L. Gogan*. Gemischt hat *Rizzi* in Mailand, gemastert *Lorenzo Montanà*, erschienen ist das Album bei *Secret Lovers Records*, und der Baumstumpf auf dem Cover stammt von *Dario Perissutti*. Auch er treibt wieder aus.
 
 ::genre::trip hop, ambient, downtempo
 
-### Bastelbande - Seconds
+### Bastelbande - Seconds *
 
 Schere, Kleber, Schlagzeug: *Bastelbande* aus Berlin kommen vom Hip-Hop und schneiden seither Samples, Schichten und Effekte so lange zurecht, bis **Trip Hop** daraus wird. Das zweite Album heißt folgerichtig *Seconds*, wobei man sich aussuchen darf, ob damit die Zeit, die Reihenfolge oder der Nachschlag gemeint ist. Zur Bastelstunde ist reichlich Besuch gekommen: *Mythie* singt in *Nostalgique du Présent* und *Shelter Syndrome*, *Ms.Mutig* in *Head Over Heels*, *Elleodin* in *Smokeless Fire*, und *Suz* hat ihren Gesang für *Rose of Jericho* in Bologna bei *Justin Bennett* eingesungen. *Nikolas Lang* bläst gleich in vier Stücken Saxofon, *Uwe Krause* Trompete, *Florian Feit* steuert zum Schluss in *Bird's View* eine Flöte bei, *Johannes Krüger* Gitarre und Bass und *Eric Bremer* die Gitarre in *For You Know Nothing*. *Disconnect* groovt als dritte Single vorneweg, *Reflections* klingt mit treibendem Bass und satten Gitarren nach einem Herbsttag am Meer. Elf Stücke, knapp 40 Minuten **Trip Hop**, **Downtempo** und **Hip-Hop** bei *S!X - Music*, gemastert von *Angelos Stoumpos*. Hält ohne Heißkleber.
 
@@ -1022,7 +1022,7 @@ Bitte eintreten, die Tür ist offen, dahinter ist es allerdings schwarz. *Gates 
 
 ::genre::shoegaze, indie rock
 
-### Ghost on the Rails - Every Room Has Told A Story
+### Ghost on the Rails - Every Room Has Told A Story *
 
 Ein hundert Jahre altes Häuschen in Hollywood soll abgerissen werden, und seine gespenstischen Bewohner möchten vorher noch schnell ihre Geschichte erzählen, nur eben nicht mit Worten. Aus dieser Vorlage baut *Ghost on the Rails* aus Los Angeles die EP *Every Room Has Told A Story*. Horrorgeschichten sind hier Hausspezialität: An Halloween mussten auf *The Century Collector* noch untote römische Legionen aus London vertrieben werden, jetzt geht es leiser zu. **Trip Hop** und **Downtempo** mit dunklen Synthesizern, Cello und orchestralem **Cinematic Ambient** führen in sechs Stücken und gut 20 Minuten durch die Zimmer: *Nonperishable* öffnet wohl die Speisekammer, *Window Seat* schaut hinaus, *Hollywood* träumt vom alten Glanz, *Knives* zieht nicht ganz zwei Minuten lang die falsche Schublade auf, *Majesty* schreitet die Treppe hinab, und *It Was Once Home* macht das Licht aus. Besichtigung nur nach Mitternacht, Makler unerwünscht.
 
