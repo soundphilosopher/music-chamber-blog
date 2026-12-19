@@ -142,6 +142,12 @@ Zum zehnten Geburtstag gibt es keine Torte, sondern Friedhofserde: *Burial Remai
 
 ::genre::osdm
 
+### Canubis - Kodokushi
+
+Kodokushi nennt man in Japan den einsamen Tod, bei dem jemand erst Wochen später gefunden wird, für ein Debütalbum ein ziemlich finsterer Titel, aber *Canubis* aus Zagreb meinen es so. Die 2024 gegründete Band spielt **Sludge Metal**, **Stoner Metal** und **Doom Metal**, mit *Jakov Žnidarec* am Mikrofon, der auch einen Teil der Texte geschrieben hat, *Andrej Juričić* und *Vibor Šarac* an den Gitarren (*Šarac* schreibt auch die Songs) und *Vilim Šipek* am Bass. Acht Stücke in gut einer halben Stunde, in Eigenregie veröffentlicht: *Dust*, *Isolated*, *George W. Kush*, *Point Blank*, *Scorn*, *Urinal Fly*, *Thaumaturge* und *Treefer*. Bei den Titeln weht neben der Schwermut auch reichlich grüner Rauch durch den Proberaum.
+
+::genre::sludge metal, stoner metal, doom metal
+
 ### Cave Sex - Ikonoklasme
 
 Vielfalt wird an der Oberfläche gefeiert, darunter weiß jeder, wo er zu stehen hat: *Cave Sex* aus Singapur haben sich über die Harmonie ihres Stadtstaats ein paar unharmonische Gedanken gemacht. Nach der selbstbetitelten EP (2024) ist *Ikonoklasme* ihr Albumdebüt bei *La Vida Es Un Mus*, ein Anti-Kriegs-Statement gegen autoritäre Kontrolle, koloniale Altlasten und das systematische Ausradieren von Minderheiten. Neun Stücke in gut 35 Minuten: *Ghost In The Land*, die Single *Exhausted Bodies*, *Burning Inside*, *Western Gaze*, *Model Minority*, *Far From The Fire*, *Forgive My Sins*, *Conditions* und *Left Behind*. Der **Post-Punk** des Trios beruft sich auf *Killing Joke* und *Bauhaus*, angetrieben von der Mechanik der **EBM**, dazu kommen **Industrial**-Kanten und die Haltung des Anarcho-Punks von *The Mob*. Geschrieben, gespielt und zwischen Mai und Dezember 2025 im Project 416 aufgenommen hat die Band alles selbst, gemischt hat *Wan G*, gemastert *Daniel Husayn*. Bilderstürmer mit Maschinendisziplin, tanzbar bis zur letzten Vorschrift.
@@ -231,6 +237,12 @@ Nach sechs Alben und über 500 Konzerten stellen sich *Deville* aus Malmö noch 
 Für das Debüt von *Dissect the Masses* brauchte es gleich zwei Schlagzeuger, und nach *Flesh Mechanics* ahnt man, warum: Einer allein hätte danach Urlaub einreichen müssen. *Robin Stone* (*Norse*) und *Kevin Paradis* (*Benighted*) trommeln als Gäste, zur Band gehören *Andrew J Guia* (*Unaligned*) mit reichlich Gift in der Stimme, *Rick Davidheiser* an der Gitarre und *Cole Daniels* (*Abyssalis*, *Unaligned*, *Fleshbore*, *Demon King*) am Bass. *A Vile Disfigurement* erscheint bei *Transcending Obscurity Records* und verbindet **Technical Death Metal** mit **Black Metal**-Finsternis und einer Prise **Deathcore**. Zehn Stücke in gut 42 Minuten: *The Beggar's Hand* lässt den Bass von der Leine, *Visions Of The Old World* wird geheimnisvoll, *The Unrelenting Madness* melancholisch, *Through The Shallows Of The Wretched* spielt mit dem Tempo, *The Harvesters Return* prügelt ohne Nachsicht, *The Dwellers Of Ruin* hypnotisiert, dann der Titeltrack mit epischem Solo, *Waltz Of The Damned* und *The Toxification Phase* mit kreischenden Obertönen. Mix und Mastering übernahm *Erik Johnson* von Dark Prophet Audio, das Artwork *Daemorph*. Den Walzer der Verdammten bitte nur mit Nackenstütze tanzen.
 
 ::genre::tech death metal, black metal, deathcore
+
+### Dissociated - Dissociated
+
+Aus Ostrołęka nach Warschau, seit 2019 unterwegs, jetzt das selbstbetitelte Album: *Dissociated* mischen **Death Metal**, **Thrash Metal** und Black Metal und haben dafür *Piotr Szewczyk* (Gesang), *Mateusz Otczyk* (Gitarre), *Albert Dawidczyk* (Bass) und *Jakub Muranowicz* (Schlagzeug) zusammen. Gemischt und gemastert hat *Mariusz Mierzejewski* im RockWizja Studio, das Cover stammt von *Belial NecroArts*. Acht Stücke, von *A Thousand Voices* über *Formation Zero*, *Lost in Maze*, *The Radiant Zenith*, *Stigma* und *Dogma* bis zu *A Sublime Purpose* und *To The Pit*. Dissoziiert klingt hier niemand, die vier sind sehr bei der Sache.
+
+::genre::death metal, thrash metal
 
 ### Doro - Wild At Heart
 
@@ -1067,6 +1079,12 @@ Für das Cover wünschte sich die Band von ihren Fans Fotos vom Vollmond, und da
 Eine Straße in Buenos Aires, sechs Klassiker und ein einziger Tag im Studio: *Hualfin Street Jazz* brauchen für ihr Debüt 28 Minuten und keine Umwege. *Lucía Montenegro* (Gesang), *Martín Gagliardi* (Gitarre), *Jonnathan Arévalo* (Bass) und *Gustavo Freiberg* (Schlagzeug) kleiden bekannte Stücke in eigene Arrangements, **Vocal Jazz** mit **Jazz Fusion** im Futter. *Night and day* kommt ohne Umstände zur Sache, *They all laughed* lacht zuletzt, *Stella by starlight* funkelt, *Nica's dream* von *Horace Silver* träumt schwungvoll, und in einem hübschen Doppel trifft *September* von *Iván Lins* auf *Cole Porters* Abschiedslied *Everytime you say goodbye*. Am meisten Heimat steckt in *El último café*, einem Tango von *Castillo* und *Stamponi*, der hier in den Jazzclub umzieht. Den letzten Kaffee nehmen wir dann noch, bitte.
 
 ::genre::vocal jazz, jazz fusion
+
+### Hyldaran - The Towers of Fydra
+
+Technik heiraten, ohne die Melodie zu verlassen: *Hyldaran* aus Turin legen bei *Ma.Ra.Cash Records* ihr Debüt vor, acht Stücke **Prog Metal** in 54 Minuten. Die Band nennt *DGM* und *Vision Divine* als Einflüsse, man hört auch *Enchant*, *Threshold*, *Dream Theater* und *Kansas*, und Sänger *Alex Piccirilli* sucht nie die Übertreibung, sondern immer die richtige Nuance. Keyboards und Gitarre greifen fein ineinander, die Gitarre glänzt besonders in den Soli. Nach dem Intro *Opening* bilden *The Vision* und *Bright Moons* ein Paar mit *Queensrÿche*-Anklängen aus der *Empire*-Zeit, der Titeltrack ist ein bewegtes Instrumental, *Anhaja* beginnt mit Klavier, *Dark Voices* und *Destiny* zeigen eine eigene Handschrift, und *Endless Years* schließt nach zehn Minuten ab. Türme, die man gerne besteigt.
+
+::genre::prog metal
 
 ### Ianshawty - Dirty Heaven
 
