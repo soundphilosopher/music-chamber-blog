@@ -1,7 +1,5 @@
 ---
 date: 2026-12-18
-pin: true
-bandcamp: true
 categories:
   - Releases
 ---
@@ -591,6 +589,12 @@ Aus Prestonsburg im Osten Kentuckys kommt Schweres, und zwar reichlich: *Gravis*
 Kimuntu ist ein Aufruf zum Humanismus: *Guy-El Mabiala*, in Brazzaville geborener Pianist, Sänger, Komponist und Produzent in München, erzählt auf seinem Album die Reise eines Kindes, das auf die Welt kommt, die anderen entdeckt, liebt, fällt, wieder aufsteht und dankbar weitergeht, und damit die Geschichte einer Menschheit, die Respekt, Würde und Solidarität vergessen hat. Am Ende steht *Vrede*, Frieden, und eine offene Frage: Warum so viel Krieg und Hass, wenn wir uns alle für den Frieden entscheiden könnten? Musikalisch ist das **Afro Jazz** mit **Jazz-Fusion**-Grooves, Soul und Balladen, eingespielt mit einer riesigen Besetzung aus Keyboards, Gitarren, Kora (*Ouz Kora*, *Elhadji Sora*), Handpan, Saxofon (*Conny Schneider*, *Jesse Davis*), Flöte, Posaune, Violine und mehr als zwanzig Stimmen. Geschrieben, komponiert und produziert hat *Mabiala* alles selbst, gemischt haben *Lukas Roth* und *Rick Wiegerinck*. Zehn Stücke: *Kikulu*, *Mwana*, *Death by the Ocean*, *Blues of my soul*, *Harmonise*, *Bolingo*, *Crime National*, *Kani (The Creed)*, *Matondo* und *Vrede*. Ein Album, das zusammenbringen will, und dafür gleich ein halbes Dorf ins Studio holt.
 
 ::genre::afro jazz, jazz fusion
+
+### Holt. - Anam Cara
+
+„Anam Cara“ ist Gälisch und heißt Seelenfreund, *aitai* ist Japanisch und heißt „ich will dich sehen“, und zwischen diesen beiden Sehnsüchten spannt *Holt.* ein ganzes Album auf. Elf kurze Songs **Alternative Rock** in 29 Minuten, die Beats zum Opener bauten *TRIXS!* und *Brody*, und bei *aitai* und *Golden Daughter* singt *cutsrevenge* mit. Dazwischen liegen das Titelstück, *wanted*, *uso bakari* (nichts als Lügen), *Kerosene*, *Skin*, *come as you are*, *esoteric*, *heno enma* und *resent*. Vom Seelenfreund bis zum Groll in einer halben Stunde, so schnell kann Freundschaft gehen.
+
+::genre::alt rock
 
 ### INoSweepo - Meraxilis
 
