@@ -5,7 +5,7 @@ categories:
   - Recap
 ---
 
-# Top 25 - Recap of 2025
+# Top 25 - Recap of 2026
 
 <div class="grid cards" align="center" markdown>
 
