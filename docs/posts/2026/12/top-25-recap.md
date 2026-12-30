@@ -27,49 +27,49 @@ categories:
 
     ## 3. Jalen Ngonda - Doctrine of Love
 
+-   ![Bastelbande - Seconds](https://f4.bcbits.com/img/a3176621454_10.jpg){ .top-list-image }
+
+    ## 4. Bastelbande - Seconds
+
 -   ![Archive - Glass Minds](https://www.normanrecords.com/artwork/large/106/211606-archive-glass-minds.jpg){ .top-list-image }
 
-    ## 4. Archive - Glass Minds
+    ## 5. Archive - Glass Minds
 
 -   ![Tricky - Different when it's Silent](https://f4.bcbits.com/img/a1789291586_10.jpg){ .top-list-image }
 
-    ## 5. Tricky - Different when it's Silent
+    ## 6. Tricky - Different when it's Silent
 
 -   ![Bosco Sacro - Inhabit](https://f4.bcbits.com/img/a1437628600_10.jpg){ .top-list-image }
 
-    ## 6. Bosco Sacro - Inhabit
+    ## 7. Bosco Sacro - Inhabit
 
 -   ![Blind Yeo - The Lemoine Point](https://f4.bcbits.com/img/a3315759574_10.jpg){ .top-list-image }
 
-    ## 7. Blind Yeo - The Lemoine Point
+    ## 8. Blind Yeo - The Lemoine Point
 
 -   ![BLKE - BLKE](https://f4.bcbits.com/img/a4071823568_10.jpg){ .top-list-image }
 
-    ## 8. BLKE - BLKE
+    ## 9. BLKE - BLKE
 
 -   ![The Womack Sisters - The Womack Sisters](https://f4.bcbits.com/img/a4248693769_10.jpg){ .top-list-image }
 
-    ## 9. The Womack Sisters - The Womack Sisters
+    ## 10. The Womack Sisters - The Womack Sisters
 
 -   ![MEMORIALS - All Clouds bring not Rain](https://f4.bcbits.com/img/a1836493075_10.jpg){ .top-list-image }
 
-    ## 10. MEMORIALS - All Clouds bring not Rain
+    ## 11. MEMORIALS - All Clouds bring not Rain
 
 -   ![American Cream Band - Twin](https://f4.bcbits.com/img/a2281342103_10.jpg){ .top-list-image }
 
-    ## 11. American Cream Band - Twin
+    ## 12. American Cream Band - Twin
 
 -   ![MØL - DREAMCRUSH](https://f4.bcbits.com/img/a0675353436_10.jpg){ .top-list-image }
 
-    ## 12. MØL - DREAMCRUSH
+    ## 13. MØL - DREAMCRUSH
 
 -   ![Angine de Poitrine - Vol. II](https://f4.bcbits.com/img/a2264495828_10.jpg){ .top-list-image }
 
-    ## 13. Angine de Poitrine - Vol. II
-
--   ![Bastelbande - Seconds](https://f4.bcbits.com/img/a3176621454_10.jpg){ .top-list-image }
-
-    ## 14. Bastelbande - Seconds
+    ## 14. Angine de Poitrine - Vol. II
 
 -   ![Russian Circles - Nine](https://f4.bcbits.com/img/a1666412586_10.jpg){ .top-list-image }
 
